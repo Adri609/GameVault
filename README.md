@@ -368,7 +368,7 @@ Este proyecto está licenciado bajo la **Apache 2.0** - mira el archivo [LICENSE
 
 **GameVault Development Team**
 
-- 🐙 GitHub: [@usuario](https://github.com/usuario)
+- 🐙 GitHub: [@usuario](https://github.com/Adri609)
 - 📧 Email: adri.bog3@gmail.com
 
 ---
